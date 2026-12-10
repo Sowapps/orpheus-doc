@@ -4,26 +4,29 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "05e0fc8a469a4efbe09150376a0e5db4",
+    "content-hash": "f1328eba4f13b7498a06082f666a55b9",
     "packages": [
         {
             "name": "orpheus/orpheus-cache",
-            "version": "v1.1.3",
+            "version": "v4.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Sowapps/orpheus-cache.git",
-                "reference": "6d4439a36f48baa580f71a1238a92efbc5d2b2e0"
+                "reference": "a98287ffb3fd1b25dba4ae810dc77f3f42916c03"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Sowapps/orpheus-cache/zipball/6d4439a36f48baa580f71a1238a92efbc5d2b2e0",
-                "reference": "6d4439a36f48baa580f71a1238a92efbc5d2b2e0",
+                "url": "https://api.github.com/repos/Sowapps/orpheus-cache/zipball/a98287ffb3fd1b25dba4ae810dc77f3f42916c03",
+                "reference": "a98287ffb3fd1b25dba4ae810dc77f3f42916c03",
                 "shasum": ""
+            },
+            "suggest": {
+                "ext-apcu": "May support APCU"
             },
             "type": "library",
             "autoload": {
                 "psr-4": {
-                    "Orpheus\\": "src"
+                    "Orpheus\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -47,34 +50,40 @@
             ],
             "support": {
                 "issues": "https://github.com/Sowapps/orpheus-cache/issues",
-                "source": "https://github.com/Sowapps/orpheus-cache/tree/v1.1.3"
+                "source": "https://github.com/Sowapps/orpheus-cache/tree/v4.0.0"
             },
-            "time": "2022-03-14T15:32:27+00:00"
+            "time": "2023-10-20T11:51:57+00:00"
         },
         {
             "name": "orpheus/orpheus-core",
-            "version": "v1.8.4",
+            "version": "v4.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Sowapps/orpheus-core.git",
-                "reference": "b454d764d6ff74d95483ffa88c09edb1c92724ef"
+                "reference": "522b776ebbf69c5b95137b0ce3475538d1153216"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Sowapps/orpheus-core/zipball/b454d764d6ff74d95483ffa88c09edb1c92724ef",
-                "reference": "b454d764d6ff74d95483ffa88c09edb1c92724ef",
+                "url": "https://api.github.com/repos/Sowapps/orpheus-core/zipball/522b776ebbf69c5b95137b0ce3475538d1153216",
+                "reference": "522b776ebbf69c5b95137b0ce3475538d1153216",
                 "shasum": ""
             },
-            "require": {
-                "orpheus/orpheus-hook": "1.*"
+            "suggest": {
+                "ext-fileinfo": "File features may require FileInfo"
             },
-            "type": "library",
+            "type": "orpheus-library",
+            "extra": {
+                "orpheus-library": {
+                    "class": "Orpheus\\Core\\OrpheusCoreLibrary",
+                    "priority": 1000
+                }
+            },
             "autoload": {
                 "files": [
                     "src/_loader.php"
                 ],
                 "psr-4": {
-                    "Orpheus\\": "src"
+                    "Orpheus\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -96,42 +105,45 @@
             ],
             "support": {
                 "issues": "https://github.com/Sowapps/orpheus-core/issues",
-                "source": "https://github.com/Sowapps/orpheus-core/tree/v1.8.4"
+                "source": "https://github.com/Sowapps/orpheus-core/tree/v4.1.1"
             },
-            "time": "2023-02-13T11:20:15+00:00"
+            "time": "2026-12-10T10:00:02+00:00"
         },
         {
             "name": "orpheus/orpheus-entitydescriptor",
-            "version": "v1.10.10",
+            "version": "v4.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Sowapps/orpheus-entitydescriptor.git",
-                "reference": "49ac7b3329d17180bc6a2bf94f15d0c474cc2592"
+                "reference": "41d72a05f1f1c67b7140c9c326dcc8086412e88d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Sowapps/orpheus-entitydescriptor/zipball/49ac7b3329d17180bc6a2bf94f15d0c474cc2592",
-                "reference": "49ac7b3329d17180bc6a2bf94f15d0c474cc2592",
+                "url": "https://api.github.com/repos/Sowapps/orpheus-entitydescriptor/zipball/41d72a05f1f1c67b7140c9c326dcc8086412e88d",
+                "reference": "41d72a05f1f1c67b7140c9c326dcc8086412e88d",
                 "shasum": ""
             },
             "require": {
-                "orpheus/orpheus-cache": "1.*",
-                "orpheus/orpheus-core": "1.*",
-                "orpheus/orpheus-hook": "1.*",
-                "orpheus/orpheus-inputcontroller": "1.*",
-                "orpheus/orpheus-publisher": "1.*",
-                "orpheus/orpheus-rendering": "1.*",
-                "orpheus/orpheus-sqladapter": "1.*",
-                "orpheus/orpheus-webtools": "1.*",
-                "orpheus/orpheus-yaml": "1.*"
+                "orpheus/orpheus-cache": "^4.0.0",
+                "orpheus/orpheus-core": "^4.0.0",
+                "orpheus/orpheus-inputcontroller": "^4.0.0",
+                "orpheus/orpheus-publisher": "^4.0.0",
+                "orpheus/orpheus-sqladapter": "^4.0.0",
+                "orpheus/orpheus-webtools": "^4.0.0",
+                "orpheus/orpheus-yaml": "^4.0.0"
             },
-            "type": "library",
+            "type": "orpheus-library",
+            "extra": {
+                "orpheus-library": {
+                    "class": "Orpheus\\EntityDescriptor\\OrpheusEntityDescriptorLibrary"
+                }
+            },
             "autoload": {
                 "files": [
                     "src/_loader.php"
                 ],
                 "psr-4": {
-                    "Orpheus\\": "src"
+                    "Orpheus\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -151,41 +163,37 @@
                 "database",
                 "entity",
                 "object",
+                "orm",
                 "orpheus",
                 "persistent"
             ],
             "support": {
                 "issues": "https://github.com/Sowapps/orpheus-entitydescriptor/issues",
-                "source": "https://github.com/Sowapps/orpheus-entitydescriptor/tree/v1.10.10"
+                "source": "https://github.com/Sowapps/orpheus-entitydescriptor/tree/v4.1.1"
             },
-            "time": "2022-03-30T16:31:53+00:00"
+            "time": "2026-12-10T10:00:07+00:00"
         },
         {
             "name": "orpheus/orpheus-form",
-            "version": "v1.1.0",
+            "version": "v4.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Sowapps/orpheus-form.git",
-                "reference": "927a966761d7d8cce29b9486bd05ed2be0519ebc"
+                "reference": "36c75d1ae0a4b7dea178e74d7e4edf88f2659970"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Sowapps/orpheus-form/zipball/927a966761d7d8cce29b9486bd05ed2be0519ebc",
-                "reference": "927a966761d7d8cce29b9486bd05ed2be0519ebc",
+                "url": "https://api.github.com/repos/Sowapps/orpheus-form/zipball/36c75d1ae0a4b7dea178e74d7e4edf88f2659970",
+                "reference": "36c75d1ae0a4b7dea178e74d7e4edf88f2659970",
                 "shasum": ""
             },
             "require": {
-                "orpheus/orpheus-cache": "1.*",
-                "orpheus/orpheus-core": "1.*",
-                "orpheus/orpheus-hook": "1.*",
-                "orpheus/orpheus-inputcontroller": "1.*",
-                "orpheus/orpheus-rendering": "1.*",
-                "orpheus/orpheus-yaml": "1.*"
+                "orpheus/orpheus-inputcontroller": "^4.0.0"
             },
             "type": "library",
             "autoload": {
                 "psr-4": {
-                    "Orpheus\\": "src"
+                    "Orpheus\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -207,23 +215,27 @@
             ],
             "support": {
                 "issues": "https://github.com/Sowapps/orpheus-form/issues",
-                "source": "https://github.com/Sowapps/orpheus-form/tree/v1.1.0"
+                "source": "https://github.com/Sowapps/orpheus-form/tree/v4.0.0"
             },
-            "time": "2022-01-13T18:05:22+00:00"
+            "time": "2023-10-04T16:17:26+00:00"
         },
         {
-            "name": "orpheus/orpheus-hook",
-            "version": "v1.0.3",
+            "name": "orpheus/orpheus-initernationalization",
+            "version": "v4.0.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/Sowapps/orpheus-hook.git",
-                "reference": "d73baed40585ad6a71db97d2e3bd49fec191bf63"
+                "url": "https://github.com/Sowapps/orpheus-initernationalization.git",
+                "reference": "76a22471aa7051c5d8e410c139b9d82ef3a2e9e0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Sowapps/orpheus-hook/zipball/d73baed40585ad6a71db97d2e3bd49fec191bf63",
-                "reference": "d73baed40585ad6a71db97d2e3bd49fec191bf63",
+                "url": "https://api.github.com/repos/Sowapps/orpheus-initernationalization/zipball/76a22471aa7051c5d8e410c139b9d82ef3a2e9e0",
+                "reference": "76a22471aa7051c5d8e410c139b9d82ef3a2e9e0",
                 "shasum": ""
+            },
+            "suggest": {
+                "ext-intl": "Intl number formatting",
+                "ext-yaml": "Yaml compatibility"
             },
             "type": "library",
             "autoload": {
@@ -231,53 +243,8 @@
                     "src/_loader.php"
                 ],
                 "psr-4": {
-                    "Orpheus\\": "src"
+                    "Orpheus\\": "src/"
                 }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Florent HAZARD",
-                    "email": "contact@sowapps.com",
-                    "homepage": "https://sowapps.com",
-                    "role": "Developer"
-                }
-            ],
-            "description": "Orpheus Hook",
-            "homepage": "https://github.com/Sowapps/orpheus-hook",
-            "keywords": [
-                "HOOK",
-                "event",
-                "orpheus"
-            ],
-            "support": {
-                "issues": "https://github.com/Sowapps/orpheus-hook/issues",
-                "source": "https://github.com/Sowapps/orpheus-hook/tree/v1.0.3"
-            },
-            "time": "2022-03-09T13:31:19+00:00"
-        },
-        {
-            "name": "orpheus/orpheus-initernationalization",
-            "version": "v1.1.4",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/Sowapps/orpheus-initernationalization.git",
-                "reference": "a1c916853bb744dc3123ac3a641427bfccd1a498"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/Sowapps/orpheus-initernationalization/zipball/a1c916853bb744dc3123ac3a641427bfccd1a498",
-                "reference": "a1c916853bb744dc3123ac3a641427bfccd1a498",
-                "shasum": ""
-            },
-            "type": "library",
-            "autoload": {
-                "files": [
-                    "src/_loader.php"
-                ]
             },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
@@ -292,38 +259,41 @@
                 }
             ],
             "description": "Orpheus Initernationalization",
+            "homepage": "https://github.com/Sowapps/orpheus-initernationalization",
             "keywords": [
+                "i18n",
                 "ini",
                 "internationalization",
-                "orpheus"
+                "orpheus",
+                "translation"
             ],
             "support": {
                 "issues": "https://github.com/Sowapps/orpheus-initernationalization/issues",
-                "source": "https://github.com/Sowapps/orpheus-initernationalization/tree/v1.1.4"
+                "source": "https://github.com/Sowapps/orpheus-initernationalization/tree/v4.0.0"
             },
-            "time": "2022-03-09T16:26:28+00:00"
+            "time": "2023-10-20T11:54:57+00:00"
         },
         {
             "name": "orpheus/orpheus-inputcontroller",
-            "version": "v1.6.0",
+            "version": "v4.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Sowapps/orpheus-inputcontroller.git",
-                "reference": "c0e3a535d2f617562bd04371cd8ed3b31f206a6f"
+                "reference": "d15eeebf89e275f3d26d93c3f0361a3657464581"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Sowapps/orpheus-inputcontroller/zipball/c0e3a535d2f617562bd04371cd8ed3b31f206a6f",
-                "reference": "c0e3a535d2f617562bd04371cd8ed3b31f206a6f",
+                "url": "https://api.github.com/repos/Sowapps/orpheus-inputcontroller/zipball/d15eeebf89e275f3d26d93c3f0361a3657464581",
+                "reference": "d15eeebf89e275f3d26d93c3f0361a3657464581",
                 "shasum": ""
             },
             "require": {
-                "orpheus/orpheus-cache": "1.*",
-                "orpheus/orpheus-core": "1.*",
-                "orpheus/orpheus-hook": "1.*",
-                "orpheus/orpheus-rendering": "1.*",
-                "orpheus/orpheus-webtools": "1.*",
-                "orpheus/orpheus-yaml": "1.*"
+                "orpheus/orpheus-cache": "^4.0.0",
+                "orpheus/orpheus-core": "^4.0.0",
+                "orpheus/orpheus-rendering": "^4.0.0",
+                "orpheus/orpheus-webtools": "^4.0.0",
+                "orpheus/orpheus-yaml": "^4.0.0",
+                "php": ">=7.4"
             },
             "type": "library",
             "autoload": {
@@ -331,7 +301,7 @@
                     "src/_loader.php"
                 ],
                 "psr-4": {
-                    "Orpheus\\": "src"
+                    "Orpheus\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -357,40 +327,40 @@
             ],
             "support": {
                 "issues": "https://github.com/Sowapps/orpheus-inputcontroller/issues",
-                "source": "https://github.com/Sowapps/orpheus-inputcontroller/tree/master"
+                "source": "https://github.com/Sowapps/orpheus-inputcontroller/tree/v4.0.2"
             },
-            "time": "2020-05-01T08:44:52+00:00"
+            "time": "2026-12-10T10:00:04+00:00"
         },
         {
             "name": "orpheus/orpheus-publisher",
-            "version": "v1.4.0",
+            "version": "v4.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Sowapps/orpheus-publisher.git",
-                "reference": "abd2495a3e6885b655e3a336869789fa43bb02c5"
+                "reference": "47be0ba453d1c94f77dab78f959f1a03a730523a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Sowapps/orpheus-publisher/zipball/abd2495a3e6885b655e3a336869789fa43bb02c5",
-                "reference": "abd2495a3e6885b655e3a336869789fa43bb02c5",
+                "url": "https://api.github.com/repos/Sowapps/orpheus-publisher/zipball/47be0ba453d1c94f77dab78f959f1a03a730523a",
+                "reference": "47be0ba453d1c94f77dab78f959f1a03a730523a",
                 "shasum": ""
             },
             "require": {
-                "orpheus/orpheus-cache": "1.*",
-                "orpheus/orpheus-core": "1.*",
-                "orpheus/orpheus-hook": "1.*",
-                "orpheus/orpheus-inputcontroller": "1.*",
-                "orpheus/orpheus-rendering": "1.*",
-                "orpheus/orpheus-sqladapter": "1.*",
-                "orpheus/orpheus-yaml": "1.*"
+                "orpheus/orpheus-core": "^4.0.0",
+                "orpheus/orpheus-sqladapter": "^4.0.0"
             },
-            "type": "library",
+            "type": "orpheus-library",
+            "extra": {
+                "orpheus-library": {
+                    "class": "Orpheus\\Publisher\\OrpheusPublisherLibrary"
+                }
+            },
             "autoload": {
                 "files": [
                     "src/_loader.php"
                 ],
                 "psr-4": {
-                    "Orpheus\\": "src"
+                    "Orpheus\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -415,35 +385,31 @@
             ],
             "support": {
                 "issues": "https://github.com/Sowapps/orpheus-publisher/issues",
-                "source": "https://github.com/Sowapps/orpheus-publisher/tree/v1.4.0"
+                "source": "https://github.com/Sowapps/orpheus-publisher/tree/v4.1.1"
             },
-            "time": "2023-02-27T15:15:10+00:00"
+            "time": "2026-12-10T10:00:09+00:00"
         },
         {
             "name": "orpheus/orpheus-rendering",
-            "version": "v1.5.4",
+            "version": "v4.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Sowapps/orpheus-rendering.git",
-                "reference": "3cbda552c036ee89c802d31457781b06b3d3fc2d"
+                "reference": "fa459228f8759a6112c4d9259afcf71af87cc3b8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Sowapps/orpheus-rendering/zipball/3cbda552c036ee89c802d31457781b06b3d3fc2d",
-                "reference": "3cbda552c036ee89c802d31457781b06b3d3fc2d",
+                "url": "https://api.github.com/repos/Sowapps/orpheus-rendering/zipball/fa459228f8759a6112c4d9259afcf71af87cc3b8",
+                "reference": "fa459228f8759a6112c4d9259afcf71af87cc3b8",
                 "shasum": ""
             },
             "require": {
-                "orpheus/orpheus-core": "1.*",
-                "orpheus/orpheus-hook": "1.*"
+                "orpheus/orpheus-core": "^4.0.0"
             },
             "type": "library",
             "autoload": {
-                "files": [
-                    "src/_loader.php"
-                ],
                 "psr-4": {
-                    "Orpheus\\": "src"
+                    "Orpheus\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -465,36 +431,33 @@
             ],
             "support": {
                 "issues": "https://github.com/Sowapps/orpheus-rendering/issues",
-                "source": "https://github.com/Sowapps/orpheus-rendering/tree/v1.5.4"
+                "source": "https://github.com/Sowapps/orpheus-rendering/tree/v4.0.0"
             },
-            "time": "2022-03-30T21:47:07+00:00"
+            "time": "2023-10-05T19:54:18+00:00"
         },
         {
             "name": "orpheus/orpheus-sqladapter",
-            "version": "v1.5.0",
+            "version": "v4.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Sowapps/orpheus-sqladapter.git",
-                "reference": "42352df54dc159a038f7739c7c41481cc909c63a"
+                "reference": "957aa6389a13a3e1711dc1f5f6e61494cc91816e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Sowapps/orpheus-sqladapter/zipball/42352df54dc159a038f7739c7c41481cc909c63a",
-                "reference": "42352df54dc159a038f7739c7c41481cc909c63a",
+                "url": "https://api.github.com/repos/Sowapps/orpheus-sqladapter/zipball/957aa6389a13a3e1711dc1f5f6e61494cc91816e",
+                "reference": "957aa6389a13a3e1711dc1f5f6e61494cc91816e",
                 "shasum": ""
             },
             "require": {
                 "ext-pdo": "*",
-                "orpheus/orpheus-cache": "1.*",
-                "orpheus/orpheus-core": "1.*"
+                "orpheus/orpheus-cache": "^4.0.0",
+                "orpheus/orpheus-core": "^4.0.0"
             },
             "type": "library",
             "autoload": {
-                "files": [
-                    "src/_loader.php"
-                ],
                 "psr-4": {
-                    "Orpheus\\": "src"
+                    "Orpheus\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -518,33 +481,36 @@
             ],
             "support": {
                 "issues": "https://github.com/Sowapps/orpheus-sqladapter/issues",
-                "source": "https://github.com/Sowapps/orpheus-sqladapter/tree/v1.5.0"
+                "source": "https://github.com/Sowapps/orpheus-sqladapter/tree/v4.0.1"
             },
-            "time": "2023-02-27T10:06:28+00:00"
+            "time": "2026-12-10T10:00:10+00:00"
         },
         {
             "name": "orpheus/orpheus-webtools",
-            "version": "v1.2.10",
+            "version": "v4.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Sowapps/orpheus-webtools.git",
-                "reference": "6e3685161e17b436b197c9d3fb0c9f486d462635"
+                "reference": "0db695a84b44558768156c3a2cad935324942077"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Sowapps/orpheus-webtools/zipball/6e3685161e17b436b197c9d3fb0c9f486d462635",
-                "reference": "6e3685161e17b436b197c9d3fb0c9f486d462635",
+                "url": "https://api.github.com/repos/Sowapps/orpheus-webtools/zipball/0db695a84b44558768156c3a2cad935324942077",
+                "reference": "0db695a84b44558768156c3a2cad935324942077",
                 "shasum": ""
             },
             "require": {
-                "orpheus/orpheus-cache": "1.*",
-                "orpheus/orpheus-core": "1.*",
-                "orpheus/orpheus-hook": "1.*"
+                "orpheus/orpheus-cache": "^4.0.0",
+                "orpheus/orpheus-core": "^4.0.0"
+            },
+            "suggest": {
+                "ext-fileinfo": "Email feature may require FileInfo",
+                "ext-openssl": "Some features require OpenSSL"
             },
             "type": "library",
             "autoload": {
                 "psr-4": {
-                    "Orpheus\\": "src"
+                    "Orpheus\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -572,31 +538,33 @@
             ],
             "support": {
                 "issues": "https://github.com/Sowapps/orpheus-webtools/issues",
-                "source": "https://github.com/Sowapps/orpheus-webtools/tree/v1.2.10"
+                "source": "https://github.com/Sowapps/orpheus-webtools/tree/v4.0.0"
             },
-            "time": "2022-03-09T16:26:34+00:00"
+            "time": "2023-10-05T20:12:27+00:00"
         },
         {
             "name": "orpheus/orpheus-yaml",
-            "version": "v1.0.2",
+            "version": "v4.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Sowapps/orpheus-yaml.git",
-                "reference": "1ebc67b3fbf5ad9b7dc1f4849f7ab48fd410582e"
+                "reference": "e0acf7246410cd005ed9859e35ebf86c62f9b5a3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Sowapps/orpheus-yaml/zipball/1ebc67b3fbf5ad9b7dc1f4849f7ab48fd410582e",
-                "reference": "1ebc67b3fbf5ad9b7dc1f4849f7ab48fd410582e",
+                "url": "https://api.github.com/repos/Sowapps/orpheus-yaml/zipball/e0acf7246410cd005ed9859e35ebf86c62f9b5a3",
+                "reference": "e0acf7246410cd005ed9859e35ebf86c62f9b5a3",
                 "shasum": ""
             },
             "require": {
-                "orpheus/orpheus-core": "1.*"
+                "ext-yaml": "*",
+                "orpheus/orpheus-core": "^4.0.0",
+                "php": ">=8.2"
             },
             "type": "library",
             "autoload": {
                 "psr-4": {
-                    "Orpheus\\": "src"
+                    "Orpheus\\": "src/"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -611,25 +579,25 @@
                     "role": "Developer"
                 }
             ],
-            "description": "Orpheus YAML",
+            "description": "Orpheus Yaml",
             "keywords": [
                 "orpheus",
                 "yaml"
             ],
             "support": {
                 "issues": "https://github.com/Sowapps/orpheus-yaml/issues",
-                "source": "https://github.com/Sowapps/orpheus-yaml/tree/v1.0.2"
+                "source": "https://github.com/Sowapps/orpheus-yaml/tree/v4.0.0"
             },
-            "time": "2022-03-09T13:31:22+00:00"
+            "time": "2023-10-05T20:12:50+00:00"
         }
     ],
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
-    "platform": [],
-    "platform-dev": [],
-    "plugin-api-version": "2.2.0"
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.6.0"
 }

@@ -6,6 +6,9 @@
 
 # App
 phpDocumentor.phar
+/cache/*
+!/cache/.gitkeep
+/scripts/__pycache__/
 
 # Non-project files
 .DS_Store
