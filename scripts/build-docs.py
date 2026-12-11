@@ -10,6 +10,7 @@ from urllib.request import urlopen
 import xml.etree.ElementTree as ET
 
 from verify_docs import build_class_graph, verify
+from reference_template import configure_template, finish_reference
 
 
 PROJECT = Path(__file__).resolve().parents[1]
@@ -54,15 +55,23 @@ def publish(output):
 def build_docs(php, workspace, inventory):
     expected = {name for _, kind, name in inventory if kind == "type"}
     ET.register_namespace("", NS)
-    with tempfile.TemporaryDirectory(prefix="build-", dir=CACHE) as temp:
+    # Keep the output on the publication filesystem for rename(), but let Twig read
+    # its many small templates from the system temporary directory (not a WSL mount).
+    with tempfile.TemporaryDirectory(prefix="build-", dir=CACHE) as temp, \
+            tempfile.TemporaryDirectory(prefix="phpdoc-theme-") as theme_dir:
         build = Path(temp)
+        theme = Path(theme_dir)
         output = build / "html"
         config = ET.parse(PROJECT / "phpdoc.xml")
         config.find(".//{*}source").set("dsn", workspace.as_posix())
         config.find(".//{*}output").text = output.as_posix()
         config.find(".//{*}cache").text = (build / "cache").as_posix()
-        config.write(build / "phpdoc.xml", encoding="utf-8", xml_declaration=True)
-        subprocess.run([php, str(phpdocumentor(build)), "run", "--config", str(build / "phpdoc.xml"),
+        phar = phpdocumentor(build)
+        subprocess.run([php, str(PROJECT / "scripts/extract-template.php"), str(phar), str(theme)], check=True)
+        configure_template(theme / "data/templates/default")
+        ET.SubElement(config.getroot(), f"{{{NS}}}template", name="default", location="./data/templates")
+        config.write(theme / "phpdoc.xml", encoding="utf-8", xml_declaration=True)
+        subprocess.run([php, str(phar), "run", "--config", str(theme / "phpdoc.xml"),
                         "--no-interaction"], cwd=workspace, check=True)
         # The default template uses the root namespace URL for the index's own heading.
         index = output / "index.html"
@@ -70,6 +79,7 @@ def build_docs(php, workspace, inventory):
         index.write_text(html.replace('href="namespaces/default.html#packages"',
                                       'href="index.html#packages"'), encoding="utf-8")
         build_class_graph(output, expected)
+        finish_reference(output)
         verify(output, expected, inventory)
         publish(output)
 

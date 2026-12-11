@@ -2,9 +2,9 @@
 
 :root {
     /* Typography */
-    --font-primary: 'Open Sans', Helvetica, Arial, sans-serif;
-    --font-secondary: 'Open Sans', Helvetica, Arial, sans-serif;
-    --font-monospace: 'Source Code Pro', monospace;
+    --font-primary: system-ui, Arial, sans-serif;
+    --font-secondary: system-ui, Arial, sans-serif;
+    --font-monospace: ui-monospace, monospace;
     --line-height--primary: 1.6;
     --letter-spacing--primary: .05rem;
     --text-base-size: 1em;

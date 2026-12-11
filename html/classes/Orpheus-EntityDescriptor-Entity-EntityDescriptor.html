@@ -12,26 +12,18 @@
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png"/>
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/base.css">
-            <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;600;700&display=swap" rel="stylesheet">
-        <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="css/template.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.0/css/all.min.css" integrity="sha256-ybRkN9dBjhcS2qrW1z+hfCxq+1aBdwyQM5wlQoQVt/0=" crossorigin="anonymous" />
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/themes/prism-okaidia.css">
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-numbers/prism-line-numbers.css">
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-highlight/prism-line-highlight.css">
-                <script src="https://cdn.jsdelivr.net/npm/fuse.js@3.4.6"></script>
-        <script src="https://cdn.jsdelivr.net/npm/css-vars-ponyfill@2"></script>
+            <link rel="stylesheet" href="css/template.css">
+                <script src="js/fuse.js"></script>
         <script src="js/template.js"></script>
         <script src="js/search.js"></script>
         <script defer src="js/searchIndex.js"></script>
     </head>
 <body id="top">
     <header class="phpdocumentor-header phpdocumentor-section">
-    <h1 class="phpdocumentor-title"><a href="" class="phpdocumentor-title__link">Orpheus</a></h1>
+    <h1 class="phpdocumentor-title"><a href="index.html" class="phpdocumentor-title__link">Orpheus</a></h1>
     <input class="phpdocumentor-header__menu-button" type="checkbox" id="menu-button" name="menu-button" />
     <label class="phpdocumentor-header__menu-icon" for="menu-button">
-        <i class="fas fa-bars"></i>
+        <span aria-hidden="true">☰</span><span class="visually-hidden">Menu</span>
     </label>
     <section data-search-form class="phpdocumentor-search">
     <label>
@@ -234,6 +226,7 @@
             
     <section class="phpdocumentor-sidebar__category -reports">
         <h2 class="phpdocumentor-sidebar__category-header">Reports</h2>
+                <h3 class="phpdocumentor-sidebar__root-package"><a href="graphs/classes.html">Class Diagram</a></h3>
                 <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/deprecated.html">Deprecated</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/errors.html">Errors</a></h3>
         <h3 class="phpdocumentor-sidebar__root-package"><a href="reports/markers.html">Markers</a></h3>
@@ -291,7 +284,7 @@ Thus, you can easily update your database using dev_entities module, and it vali
 
     <h5 class="phpdocumentor-tag-list__heading" id="tags">
         Tags
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#tags" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h5>
     <dl class="phpdocumentor-tag-list">
@@ -309,7 +302,7 @@ Thus, you can easily update your database using dev_entities module, and it vali
     
 <h3 id="toc">
     Table of Contents
-    <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#toc" class="headerlink"><i class="fas fa-link"></i></a>
+    <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#toc" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
 </h3>
 
@@ -321,7 +314,7 @@ Thus, you can easily update your database using dev_entities module, and it vali
 
 <h4 id="toc-constants">
     Constants
-    <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#toc-constants" class="headerlink"><i class="fas fa-link"></i></a>
+    <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#toc-constants" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
 </h4>
 <dl class="phpdocumentor-table-of-contents">
@@ -354,7 +347,7 @@ Thus, you can easily update your database using dev_entities module, and it vali
 
 <h4 id="toc-properties">
     Properties
-    <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#toc-properties" class="headerlink"><i class="fas fa-link"></i></a>
+    <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#toc-properties" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
 </h4>
 <dl class="phpdocumentor-table-of-contents">
@@ -432,7 +425,7 @@ Thus, you can easily update your database using dev_entities module, and it vali
 
 <h4 id="toc-methods">
     Methods
-    <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#toc-methods" class="headerlink"><i class="fas fa-link"></i></a>
+    <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#toc-methods" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
 </h4>
 <dl class="phpdocumentor-table-of-contents">
@@ -597,13 +590,13 @@ it validates explicitly then parse value to ensure the value is valid</dd>
     <section class="phpdocumentor-constants">
         <h3 class="phpdocumentor-elements__header" id="constants">
             Constants
-            <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#constants" class="headerlink"><i class="fas fa-link"></i></a>
+            <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#constants" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
         </h3>
                     <article class="phpdocumentor-element -constant -public ">
     <h4 class="phpdocumentor-element__name" id="constant_CACHE_DESCRIPTOR">
         CACHE_DESCRIPTOR
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#constant_CACHE_DESCRIPTOR" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#constant_CACHE_DESCRIPTOR" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
 
@@ -633,7 +626,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
                     <article class="phpdocumentor-element -constant -public ">
     <h4 class="phpdocumentor-element__name" id="constant_DEFAULT_FIELD_ID">
         DEFAULT_FIELD_ID
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#constant_DEFAULT_FIELD_ID" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#constant_DEFAULT_FIELD_ID" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
 
@@ -663,7 +656,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
                     <article class="phpdocumentor-element -constant -public ">
     <h4 class="phpdocumentor-element__name" id="constant_FLAG_ABSTRACT">
         FLAG_ABSTRACT
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#constant_FLAG_ABSTRACT" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#constant_FLAG_ABSTRACT" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
 
@@ -693,7 +686,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
                     <article class="phpdocumentor-element -constant -public ">
     <h4 class="phpdocumentor-element__name" id="constant_VERSION">
         VERSION
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#constant_VERSION" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#constant_VERSION" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
 
@@ -726,7 +719,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
     <section class="phpdocumentor-properties">
         <h3 class="phpdocumentor-elements__header" id="properties">
             Properties
-            <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#properties" class="headerlink"><i class="fas fa-link"></i></a>
+            <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#properties" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
         </h3>
                     <article
@@ -738,7 +731,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="property_abstract">
         $abstract
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_abstract" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_abstract" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
         <span class="phpdocumentor-element__modifiers">
                                             </span>
@@ -776,7 +769,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="property_class">
         $class
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_class" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_class" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
         <span class="phpdocumentor-element__modifiers">
                                             </span>
@@ -814,7 +807,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="property_domain">
         $domain
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_domain" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_domain" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
         <span class="phpdocumentor-element__modifiers">
                                             </span>
@@ -852,7 +845,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="property_fields">
         $fields
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_fields" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_fields" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
         <span class="phpdocumentor-element__modifiers">
                                             </span>
@@ -890,7 +883,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="property_idField">
         $idField
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_idField" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_idField" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
         <span class="phpdocumentor-element__modifiers">
                                             </span>
@@ -928,7 +921,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="property_indexes">
         $indexes
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_indexes" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_indexes" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
         <span class="phpdocumentor-element__modifiers">
                                             </span>
@@ -966,7 +959,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="property_name">
         $name
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_name" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_name" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
         <span class="phpdocumentor-element__modifiers">
                                             </span>
@@ -1004,7 +997,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="property_table">
         $table
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_table" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_table" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
         <span class="phpdocumentor-element__modifiers">
                                             </span>
@@ -1042,7 +1035,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="property_typeClasses">
         $typeClasses
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_typeClasses" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_typeClasses" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
         <span class="phpdocumentor-element__modifiers">
                                             </span>
@@ -1080,7 +1073,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="property_version">
         $version
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_version" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#property_version" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
         <span class="phpdocumentor-element__modifiers">
                                             </span>
@@ -1114,7 +1107,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
             <section class="phpdocumentor-methods">
         <h3 class="phpdocumentor-elements__header" id="methods">
             Methods
-            <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#methods" class="headerlink"><i class="fas fa-link"></i></a>
+            <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#methods" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
         </h3>
                     <article
@@ -1125,7 +1118,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_build">
         build()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_build" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_build" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1172,7 +1165,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
     
     <h5 class="phpdocumentor-tag-list__heading" id="method_build_tags">
         Tags
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_build_tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_build_tags" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h5>
     <dl class="phpdocumentor-tag-list">
@@ -1205,7 +1198,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_getClass">
         getClass()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getClass" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getClass" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1243,7 +1236,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_getDomain">
         getDomain()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getDomain" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getDomain" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1281,7 +1274,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_getField">
         getField()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getField" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getField" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1332,7 +1325,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_getFields">
         getFields()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getFields" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getFields" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1371,7 +1364,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_getFieldsName">
         getFieldsName()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getFieldsName" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getFieldsName" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1410,7 +1403,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_getIdField">
         getIdField()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getIdField" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getIdField" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1448,7 +1441,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_getIndexes">
         getIndexes()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getIndexes" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getIndexes" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1487,7 +1480,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_getName">
         getName()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getName" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getName" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1530,7 +1523,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_getTable">
         getTable()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getTable" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getTable" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1568,7 +1561,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_getType">
         getType()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getType" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_getType" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1619,7 +1612,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_isAbstract">
         isAbstract()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_isAbstract" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_isAbstract" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1662,7 +1655,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_load">
         load()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_load" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_load" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1703,7 +1696,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
     
     <h5 class="phpdocumentor-tag-list__heading" id="method_load_tags">
         Tags
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_load_tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_load_tags" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h5>
     <dl class="phpdocumentor-tag-list">
@@ -1736,7 +1729,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_parseType">
         parseType()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_parseType" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_parseType" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1770,7 +1763,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
     
     <h5 class="phpdocumentor-tag-list__heading" id="method_parseType_tags">
         Tags
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_parseType_tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_parseType_tags" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h5>
     <dl class="phpdocumentor-tag-list">
@@ -1799,7 +1792,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_registerType">
         registerType()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_registerType" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_registerType" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1851,7 +1844,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_setAbstract">
         setAbstract()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_setAbstract" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_setAbstract" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1906,7 +1899,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_setClass">
         setClass()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_setClass" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_setClass" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1950,7 +1943,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_setDomain">
         setDomain()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_setDomain" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_setDomain" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -1994,7 +1987,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_setIdField">
         setIdField()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_setIdField" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_setIdField" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -2038,7 +2031,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_setTable">
         setTable()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_setTable" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_setTable" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -2082,7 +2075,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_validate">
         validate()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_validate" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_validate" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -2158,7 +2151,7 @@ it validates explicitly then parse value to ensure the value is valid</dd>
 >
     <h4 class="phpdocumentor-element__name" id="method_validateFieldValue">
         validateFieldValue()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_validateFieldValue" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_validateFieldValue" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -2219,7 +2212,7 @@ it validates explicitly then parse value to ensure the value is valid</p>
     
     <h5 class="phpdocumentor-tag-list__heading" id="method_validateFieldValue_tags">
         Tags
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_validateFieldValue_tags" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method_validateFieldValue_tags" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h5>
     <dl class="phpdocumentor-tag-list">
@@ -2245,7 +2238,7 @@ it validates explicitly then parse value to ensure the value is valid</p>
 >
     <h4 class="phpdocumentor-element__name" id="method___construct">
         __construct()
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method___construct" class="headerlink"><i class="fas fa-link"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#method___construct" class="headerlink"><span aria-hidden="true">¶</span><span class="visually-hidden">Permalink</span></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
@@ -2385,7 +2378,7 @@ it validates explicitly then parse value to ensure the value is valid</p>
     <section class="phpdocumentor-search-results__dialog">
         <header class="phpdocumentor-search-results__header">
             <h2 class="phpdocumentor-search-results__title">Search results</h2>
-            <button class="phpdocumentor-search-results__close"><i class="fas fa-times"></i></button>
+            <button class="phpdocumentor-search-results__close"><span aria-hidden="true">×</span><span class="visually-hidden">Close search</span></button>
         </header>
         <section class="phpdocumentor-search-results__body">
             <ul class="phpdocumentor-search-results__entries"></ul>
@@ -2393,16 +2386,10 @@ it validates explicitly then parse value to ensure the value is valid</p>
     </section>
 </section>
         </div>
-        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#top" class="phpdocumentor-back-to-top"><i class="fas fa-chevron-circle-up"></i></a>
+        <a href="classes/Orpheus-EntityDescriptor-Entity-EntityDescriptor.html#top" class="phpdocumentor-back-to-top"><span aria-hidden="true">↑</span><span class="visually-hidden">Back to top</span></a>
 
     </main>
 
-    <script>
-        cssVars({});
-    </script>
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/prism.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/autoloader/prism-autoloader.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-numbers/prism-line-numbers.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.23.0/plugins/line-highlight/prism-line-highlight.min.js"></script>
+    
 </body>
 </html>

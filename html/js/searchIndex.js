@@ -240,12 +240,8 @@ Search.appendIndex(
             "name": "IS_WEB",
             "summary": "",
             "url": "namespaces/default.html#constant_IS_WEB"
-        },                {
-            "fqsen": "\\THEMES_PATH",
-            "name": "THEMES_PATH",
-            "summary": "",
-            "url": "namespaces/default.html#constant_THEMES_PATH"
-        },                {
+        },                {"fqsen": "\\THEMES_PATH", "name": "THEMES_PATH", "summary": "Orpheus/system/bootstrap.php", "url": "namespaces/default.html#constant_THEMES_PATH"},
+        {"fqsen": "\\THEMES_PATH", "name": "THEMES_PATH", "summary": "Orpheus/system/constants.php", "url": "namespaces/default.html#constant_THEMES_PATH--orpheus-system-constants"},                {
             "fqsen": "\\DEFAULT_PATH",
             "name": "DEFAULT_PATH",
             "summary": "",
@@ -355,12 +351,8 @@ Search.appendIndex(
             "name": "TIME",
             "summary": "",
             "url": "namespaces/default.html#constant_TIME"
-        },                {
-            "fqsen": "\\DEFAULT_LOCALE",
-            "name": "DEFAULT_LOCALE",
-            "summary": "",
-            "url": "namespaces/default.html#constant_DEFAULT_LOCALE"
-        },                {
+        },                {"fqsen": "\\DEFAULT_LOCALE", "name": "DEFAULT_LOCALE", "summary": "orpheus-core/src/Core/OrpheusCoreLibrary.php", "url": "namespaces/default.html#constant_DEFAULT_LOCALE"},
+        {"fqsen": "\\DEFAULT_LOCALE", "name": "DEFAULT_LOCALE", "summary": "Orpheus/system/constants.php", "url": "namespaces/default.html#constant_DEFAULT_LOCALE--orpheus-system-constants"},                {
             "fqsen": "\\HTTPS",
             "name": "HTTPS",
             "summary": "",

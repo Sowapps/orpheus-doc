@@ -1,0 +1,50 @@
+{% extends 'base.html.twig' %}
+{% block title %}Class Diagram · {{ project.name }}{% endblock %}
+{% block stylesheets %}
+    {{ parent() }}
+    <style>
+        .graph-panel { width: 100%; min-width: 0; }
+        .graph-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-bottom: 1rem; }
+        .graph-tools h2 { margin: 0 auto 0 0; }
+        .graph-tools button { background: white; border: 1px solid currentColor; border-radius: .25rem;
+            color: inherit; cursor: pointer; font: inherit; padding: .3rem .6rem; }
+        .phpdocumentor-class-graph { height: 68vh; border-color: #bcc7c1; background: white; }
+        #scene { transform-origin: 0 0; cursor: grab; }
+        #scene:active { cursor: grabbing; }
+        #scene svg { width: 100%; height: auto; display: block; }
+        #scene a { cursor: pointer; }
+        #scene a:hover polygon, #scene a:focus polygon { fill: #d3efce; }
+    </style>
+{% endblock %}
+{% block javascripts %}
+    {{ parent() }}
+    <script src="js/panzoom.js"></script>
+{% endblock %}
+{% block content %}
+    <div class="graph-panel">
+    <div class="graph-tools">
+        <h2>Class Diagram</h2>
+        <button type="button" id="zoom-in">Zoom in</button>
+        <button type="button" id="zoom-out">Zoom out</button>
+        <button type="button" id="reset-view">Reset view</button>
+        <a href="graphs/classes.svg">Open SVG</a>
+    </div>
+    <div class="phpdocumentor-class-graph" aria-label="Class relationships">
+        <div id="scene"><!-- ORPHEUS_CLASS_GRAPH --></div>
+    </div>
+    </div>
+    <script>
+        const scene = document.getElementById('scene');
+        const viewport = scene.parentElement;
+        const diagram = panzoom(scene, {smoothScroll: false, minZoom: 0.1, maxZoom: 20});
+        function zoom(factor) {
+            diagram.zoomTo(viewport.clientWidth / 2, viewport.clientHeight / 2, factor);
+        }
+        document.getElementById('zoom-in').onclick = () => zoom(1.5);
+        document.getElementById('zoom-out').onclick = () => zoom(1 / 1.5);
+        document.getElementById('reset-view').onclick = () => {
+            diagram.zoomAbs(0, 0, 1);
+            diagram.moveTo(0, 0);
+        };
+    </script>
+{% endblock %}

@@ -27,4 +27,5 @@
       <default-package-name>orpheus</default-package-name>
     </api>
   </version>
+  <setting name="graphs.enabled" value="true"/>
 </phpdocumentor>
