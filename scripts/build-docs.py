@@ -51,7 +51,8 @@ def publish(output):
         shutil.rmtree(previous)
 
 
-def build_docs(php, workspace, expected):
+def build_docs(php, workspace, inventory):
+    expected = {name for _, kind, name in inventory if kind == "type"}
     ET.register_namespace("", NS)
     with tempfile.TemporaryDirectory(prefix="build-", dir=CACHE) as temp:
         build = Path(temp)
@@ -69,12 +70,12 @@ def build_docs(php, workspace, expected):
         index.write_text(html.replace('href="namespaces/default.html#packages"',
                                       'href="index.html#packages"'), encoding="utf-8")
         build_class_graph(output, expected)
-        verify(output, expected)
+        verify(output, expected, inventory)
         publish(output)
 
 
 if __name__ == "__main__":
     try:
-        build_docs(sys.argv[1], Path(sys.argv[2]), set(json.load(sys.stdin)))
+        build_docs(sys.argv[1], Path(sys.argv[2]), json.load(sys.stdin))
     except (OSError, ValueError, RuntimeError, subprocess.CalledProcessError) as error:
         sys.exit(f"Documentation build failed: {error}")

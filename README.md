@@ -22,7 +22,49 @@ php scripts/phpdoc.php /path/to/orpheus-workspace
 
 The first build downloads phpDocumentor 3.10.0 from its official release and verifies its SHA-256 checksum. Subsequent builds reuse the verified PHAR in `cache/`. Composer dependencies are managed separately. The API build reads the source directories directly.
 
-The command builds in a fresh directory, checks the public type inventory, local links, diagram, annotations and search index, and replaces `html/` after validation. A failed check exits with a nonzero status. Review the changes in `html/` together, including removed pages for types that no longer exist.
+The command checks source package annotations, builds in a fresh directory and verifies package membership, public types, local links, the diagram, annotations and the search index before replacing `html/`. A failed check exits with a nonzero status. Review the changes in `html/` together, including removed pages for types that no longer exist.
+
+## PHPDoc packages
+
+Each class, interface, trait, enum, named function outside a type and global constant has one
+`@package` tag in its own DocBlock. This includes conditional declarations and constants
+created with a literal name in `define()`. Methods, properties, class constants and anonymous
+functions do not need a tag. Use the part of the repository's Composer name after the slash.
+For example, `orpheus/orpheus-framework` gives `@package orpheus-framework`.
+phpDocumentor uses hyphens to build the package hierarchy.
+
+Run these commands from `orpheus-doc` with PHP 8.4 CLI, SimpleXML and the tokenizer.
+The source paths come from [phpdoc.xml](phpdoc.xml). The cached check also needs Git.
+
+```sh
+php scripts/phpdoc-packages.php --check
+php scripts/phpdoc-packages.php --fix
+php scripts/phpdoc-packages.php --check --cached
+```
+
+`--fix` edits working files only. Review and stage the changes yourself. Both checks are
+read-only. The cached check reads each repository's entire indexed source scope and indexed
+`composer.json`, including when only the package name changes. To select a single checkout,
+put `--repo` and its directory name before the mode, for example
+`php scripts/phpdoc-packages.php --repo Orpheus --check --cached`.
+
+### Pre-commit check
+
+The shared Orpheus workspace hook already runs this check for each documented repository.
+Check the active path with `git config --get core.hooksPath` and test it from a source
+repository with `git hook run pre-commit`. The workspace hook is local to that installation.
+
+For a separate clone with the same sibling directory layout, add the following command to
+the source repository's active `pre-commit` shell hook before its final exit. Preserve any
+existing checks. If no hook exists, create `.git/hooks/pre-commit` with a `#!/bin/sh` first
+line and make it executable. Replace `orpheus-core` with the checkout name in `phpdoc.xml`.
+
+```sh
+php ../orpheus-doc/scripts/phpdoc-packages.php --repo orpheus-core --check --cached || exit 1
+```
+
+Git does not distribute local hooks with a clone. The documentation build checks the
+selected source files independently of hook activation.
 
 ## Contributing API descriptions
 

@@ -1,4 +1,5 @@
 """Validate generated pages, search destinations and the class diagram before publication."""
+from collections import Counter
 from html.parser import HTMLParser
 import json
 import re
@@ -67,7 +68,24 @@ def build_class_graph(root, expected):
                    input="\n".join(dot), encoding="utf-8", check=True)
 
 
-def verify(root, expected):
+def verify_packages(root, inventory):
+    # Keep duplicate global names. Two source files can declare the same constant.
+    expected = Counter((package, kind, name.replace("\\", "-") if kind == "type" else name)
+                       for package, kind, name in inventory)
+    actual = Counter()
+    for path in (root / "packages").glob("*.html"):
+        html = path.read_text(encoding="utf-8")
+        for name in re.findall(r'__entry -(?:class|interface|trait|enum)"><a href="classes/([^"]+)\.html"', html):
+            actual[path.stem, "type", name] += 1
+        for kind, name in re.findall(r'<h4 [^>]+id="(function|constant)_([^"]+)"', html):
+            actual[path.stem, kind, name] += 1
+    if expected != actual:
+        raise ValueError(f"Package inventory differs. Missing {expected - actual}, unexpected {actual - expected}")
+    print(f"Verified {len(inventory)} declarations in {len({item[0] for item in inventory})} packages.")
+
+
+def verify(root, expected, inventory):
+    verify_packages(root, inventory)
     files = {path.relative_to(root).as_posix() for path in root.rglob("*") if path.is_file()}
     required = {"index.html", "indices/files.html", "reports/errors.html", "graphs/classes.svg"}
     if not required <= files:
